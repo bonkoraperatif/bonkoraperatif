@@ -8,7 +8,7 @@
 
 Akhisar Hürriyet Mahallesi'nde tavuk tantuni, tavuk döner, tost, çiğ köfte ve menü fırsatlarıyla hızlı, sıcak ve doyurucu lezzet noktası.
 
-- 📞 [Telefonla Ara (0 535 514 58 45)](tel:+905355145845)
+- 📞 [Telefonla Ara - 0 535 514 58 45](tel:+905355145845)
 - 💬 [WhatsApp Sipariş](https://wa.me/905355145845)
 
 ---
@@ -17,10 +17,10 @@ Akhisar Hürriyet Mahallesi'nde tavuk tantuni, tavuk döner, tost, çiğ köfte 
 
 Telefon, WhatsApp, Trendyol Yemek, Yemeksepeti ve Getir Yemek üzerinden sipariş verebilirsiniz:
 
-- **WhatsApp:** Hızlı sipariş ve bilgi
-- **Trendyol Yemek:** Online sipariş
-- **Yemeksepeti:** Online sipariş
-- **Getir Yemek:** Online sipariş
+- [**WhatsApp:** Hızlı sipariş ve bilgi](https://wa.me/905355145845)
+- [**Trendyol Yemek:** Online sipariş](https://tgoyemek.com/restoranlar/452565)
+- [**Yemeksepeti:** Online sipariş](https://www.yemeksepeti.com/restaurant/owvw/bonkor-aperatif)
+- [**Getir Yemek:** Online sipariş](https://getir.com/yemek/restoran/bonkor-aperatif-akhisar-hurriyet-mah-akhisar-manisa/)
 
 ---
 
