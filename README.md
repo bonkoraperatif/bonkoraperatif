@@ -8,7 +8,7 @@
 
 Akhisar Hürriyet Mahallesi'nde tavuk tantuni, tavuk döner, tost, çiğ köfte ve menü fırsatlarıyla hızlı, sıcak ve doyurucu lezzet noktası.
 
-- 📞 [Telefonla Ara](tel:+905355145845)
+- 📞 [Telefonla Ara (0 535 514 58 45)](tel:+905355145845)
 - 💬 [WhatsApp Sipariş](https://wa.me/905355145845)
 
 ---
